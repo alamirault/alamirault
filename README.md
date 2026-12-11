@@ -8,7 +8,7 @@
 - ![](./assets/pr-merged.svg) [Fix actualite date format](https://github.com/alamirault/fftt-api-src/pull/25) on [alamirault/fftt-api-src](https://github.com/alamirault/fftt-api-src) (5 months ago)
 - ![](./assets/pr-merged.svg) [Fix typo mongodb driver manager option](https://github.com/php/doc-fr/pull/2632) on [php/doc-fr](https://github.com/php/doc-fr) (9 months ago)
 - ![](./assets/pr-closed.svg) [Replace annotation by attribute wording](https://github.com/api-platform/docs/pull/2254) on [api-platform/docs](https://github.com/api-platform/docs) (9 months ago)
-- ![](./assets/pr-merged.svg) [[Process] Adjust Process mustRun method phpdoc](https://github.com/symfony/symfony/pull/63096) on [symfony/symfony](https://github.com/symfony/symfony) (10 months ago)
+- ![](./assets/pr-merged.svg) [[Process] Adjust Process mustRun method phpdoc](https://github.com/symfony/symfony/pull/63096) on [symfony/symfony](https://github.com/symfony/symfony) (11 months ago)
 - ![](./assets/pr-open.svg) [Fix variable name](https://github.com/anthropics/prompt-eng-interactive-tutorial/pull/59) on [anthropics/prompt-eng-interactive-tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) (11 months ago)
 - ![](./assets/pr-closed.svg) [wip](https://github.com/alamirault/fftt-api-src/pull/23) on [alamirault/fftt-api-src](https://github.com/alamirault/fftt-api-src) (11 months ago)
 - ![](./assets/pr-merged.svg) [Fix compatibility with php-cs-fixer 3.90.0, do not rely on PhpCsFixer finder](https://github.com/erickskrauch/php-cs-fixer-custom-fixers/pull/16) on [erickskrauch/php-cs-fixer-custom-fixers](https://github.com/erickskrauch/php-cs-fixer-custom-fixers) (1 year ago)
